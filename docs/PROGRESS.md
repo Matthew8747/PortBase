@@ -1,5 +1,5 @@
 # PROGRESS.md — log, open items, reminders
-docs-version: 18
+docs-version: 19
 
 > Append-only log + living checklist. Any chat session working on this project: read PLAN.md → PROFILE.md → DESIGN.md → this file, then continue from "Next actions".
 
@@ -36,6 +36,7 @@ docs-version: 18
 | 2026-07-20 | IA draft: 7 page types; rejected Blog/Uses/Now/Speaking/Lab pages |
 
 ## Session log
+- **2026-12-29 (dissertation repo moved):** Matt moved the dissertation pipeline to `github.com/Matthew8747/bikefit-sensor-pipeline` to keep participant data out of a public git history (details stay off the public repo — see Matt). Swapped the URL in `content/projects.ts` (bike-fit case study, "Pipeline source") and `docs/PROFILES.md` (the GitHub profile README to paste), and corrected the repo name recorded in `docs/PROFILE.md`. New URL verified live (200). No other reference to the old repo remains in source or docs.
 - **2026-11-07 (THE AI-TELLS CULL — shipped):** Matt asked for the pattern cull to go into the same PR as the type change. All five tells are gone from the built site. The full table and the reasoning now live in `docs/SYSTEM.md` §11, and `docs/DESIGN.md` anti-patterns points at it, so a later session cannot quietly rebuild them.
   - **Scroll reveals deleted outright.** `components/reveal.tsx` is removed and its ~85 call sites across `/`, `/about`, `/cv`, `/work` and `/work/[slug]` are now plain `div` / `section` / `Link`. A 20px fade-up on every block is the clearest generated-page tell there is, it withholds content the reader came for, and it was already fighting the product: the print stylesheet had to force `.reveal` visible or everything below the fold printed blank, and in-page anchors could land on a block that had not revealed yet. Both workarounds are gone with it. **The hero sequence stays** — one deliberate entrance under 1.5s, then silence, per the locked design decision.
   - **The `SCROLL` cue is gone** from the hero, with its keyframes, its two breakpoint overrides, its reduced-motion rule and its print-hide entry. It told a reader how to use a web page.

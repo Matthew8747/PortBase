@@ -336,7 +336,7 @@ export const featured: Project[] = [
       "body does, and whether it differs between men and women. I designed the protocol, ran every session, " +
       "and built the pipeline from raw sensor stream to finding.",
     tech: ["Experiment design", "Python", "COSMED", "Qualisys & Theia3D", "EMG"],
-    links: [{ label: "Pipeline source", href: "https://github.com/Matthew8747/Bikefit-Data-Pipeline" }],
+    links: [{ label: "Pipeline source", href: "https://github.com/Matthew8747/bikefit-sensor-pipeline" }],
     figure: {
       kind: "diagram",
       name: "bike-fit-pipeline",

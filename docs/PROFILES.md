@@ -42,7 +42,7 @@ Written up properly, with the reasoning and the trade-offs, at **[mattpearson.de
 - **[BUBC](https://github.com/Matthew8747/BUBC)** — The University of Bath Boat Club website,
   built for a committee that turns over every year. Editors publish a race report in under five
   minutes; it runs for about ten pounds a year. [Live site](https://bubc.co.uk).
-- **[Bike fit study](https://github.com/Matthew8747/Bikefit-Data-Pipeline)** — My dissertation,
+- **[Bike fit study](https://github.com/Matthew8747/bikefit-sensor-pipeline)** — My dissertation,
   graded 82%. Fifty-one participants across three sessions each. I designed the protocol, ran
   every session, and built the pipeline that reconciles six instrument streams onto one timeline.
 
